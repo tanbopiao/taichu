@@ -1,6 +1,57 @@
 # taichu
 [Taixuan Sequence] Taichu - Primordial-Begin oscillation spectrum
 
+## 定名语义
+太初，万有之始、气之先动：一元既动，生波成谱，谱者万相之影。
+Taichu - Primordial-Begin oscillation spectrum：以最小振荡基元生成一切信号，谱可还原其初。
+
+## 定名语义与工程映射
+
+| 道统语义 | 工程语义 |
+|---|---|
+| 太初基元 | 振荡模式（freq/amp/phase 三参数），`add_mode` |
+| 一动生波 | 确定性信号合成，`synthesize(n)` |
+| 万相归谱 | 频谱分解 `{freq: (amp, phase)}`，`analyze` |
+| 谱还原初 | 谱重构与残差度量，`reconstruct` / `residual` |
+| 谱指纹 | 规范化 sha256 封印，`seal` / `fingerprint` / `verify` |
+| 篡改现形 | 指纹不符即 `TamperError`，`verify_signal` |
+| 谱链环环相扣 | 逐环哈希链封印，`seal_chain` / `verify_chain`，断链现形 |
+
+## 快速开始
+
+```bash
+python -m unittest discover -v   # 12 测全绿
+python taichu_cli.py self        # 六断言自检
+python taichu_cli.py demo        # 演示
+python examples/demo.py          # 路径自举示例
+```
+
+```python
+from taichu import Taichu
+t = Taichu().add_mode(3, 1.0, 0.0).add_mode(7, 0.5)
+sig = t.synthesize(64)          # 合成
+spec, fp = t.seal(sig)          # 分解 + 指纹封印
+assert t.verify(spec, fp)       # 核验通过；篡改即现形
+```
+
+## 六件套清单
+
+| 件 | 文件 |
+|---|---|
+| 核心 | `taichu.py` |
+| 测试 | `test_taichu.py`（12 例） |
+| CLI | `taichu_cli.py`（self 六断言 + demo） |
+| 示例 | `examples/demo.py` |
+| 回归 | `tests/regression.md`（R1–R3） |
+| 说明 | `README.md`（本文件） |
+
 ## Usage
 
-本仓为文档/设计稿集合，无需安装，直接浏览文件即可。
+无需安装，仅依赖 Python 标准库；克隆后按「快速开始」验证即可。
+
+## 保存价值与利用方案
+
+价值：太初仓以最小完备的方式固化「模式合成—谱分解—指纹封印—链式核验」闭环，
+是体系内一切"确定性生成 + 防篡改核验"叙事的最小教学件与验收样版。
+利用：①作为新仓六件套长成的参考骨架；②谱链封印可直接复用于快照/账本类仓的完整性核验；
+③合成—分解互逆性质可作为其他数值仓回归测试的对照基准。
