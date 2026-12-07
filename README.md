@@ -55,3 +55,16 @@ assert t.verify(spec, fp)       # 核验通过；篡改即现形
 是体系内一切"确定性生成 + 防篡改核验"叙事的最小教学件与验收样版。
 利用：①作为新仓六件套长成的参考骨架；②谱链封印可直接复用于快照/账本类仓的完整性核验；
 ③合成—分解互逆性质可作为其他数值仓回归测试的对照基准。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
