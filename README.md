@@ -1,4 +1,5 @@
 # taichu
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 [Taixuan Sequence] Taichu - Primordial-Begin oscillation spectrum
 
 ## 定名语义
@@ -74,3 +75,15 @@ assert t.verify(spec, fp)       # 核验通过；篡改即现形
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is taichu?**
+taichu (taichu) — 太初，万有之始、气之先动：一元既动，生波成谱，谱者万相之影。 Taichu - Primordial-Begin oscillation spectrum：以最小振荡基元生成一切信号，谱可还原其初。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

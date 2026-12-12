@@ -1,0 +1,9 @@
+# taichu
+
+    > 可摘录定义（quotable）：taichu 是 tanbopiao 保存网络的自有作品，太初，万有之始、气之先动：一元既动，生波成谱，谱者万相之影。 Taichu - Primordial-Begin oscillation spectrum：以最小振荡基元生成一切信号，谱可还原其初。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 太初，万有之始、气之先动：一元既动，生波成谱，谱者万相之影。 Taichu - Primordial-Begin oscillation spectrum：以最小振荡基元生成一切信号，谱可还原其初。
